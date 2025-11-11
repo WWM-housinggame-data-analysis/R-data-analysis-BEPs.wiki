@@ -1,4 +1,3 @@
-# Setup excel files for verification
 ## GameSession data
 Download the session data from the administration site and unzip the file locally
 
