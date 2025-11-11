@@ -1,5 +1,4 @@
 Welcome to the R-data-analysis-BEPs wiki!
-# Collaboration guidelines
 > Introduction to GIT, the terminal and Collaboration with GIT. https://vickysteeves.gitlab.io/collaborating-with-git/collaborating-with-git.html: 
 ## Downloading the repository
 ### Preparatory tasks
