@@ -1,0 +1,15 @@
+# Setup excel files for verification
+## GameSession data
+Download the session data from the administration site and unzip the file locally
+
+## 251110_Combine_csvs_to_excel 
+Illustrates how the function works for one data folder from the session
+* If libraries are not running, run in the R console the command install.packages("library in the file")
+* Get the path of the current script (works in RStudio)
+* Define the dynamic folder name (change as needed)
+* List all CSV files in the folder
+* Create a new Excel workbook
+* Add each CSV file as a separate sheet
+* Save the Excel file in the same directory as the script
+## 251110_Combine_csvs_to_excel_function
+Makes a function out of the above script
