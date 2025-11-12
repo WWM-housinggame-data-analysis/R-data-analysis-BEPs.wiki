@@ -1,3 +1,12 @@
+Following this collaboration instructions
+https://github.com/WWM-housinggame-data-analysis/R-data-analysis-BEPs/issues/8
+* git init
+* git add .
+* git commit -m "Comment"
+* git branch -M main (create a branch name)
+* git remote add origin https://github.com/WWM-housinggame-data-analysis/R-data-analysis-BEPs.git (link to repository to add to)
+* git push -u origin main (from local to own branch what evername is)      
+
 #vjcortesa
 * Rearranging file structure and naming to allow for collaboration
 * Datasets, combine cvs to excel and how did players spend their money start
