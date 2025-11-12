@@ -1,5 +1,6 @@
 Following these collaboration instructions and git simple guide
 https://github.com/WWM-housinggame-data-analysis/R-data-analysis-BEPs/issues/8
+
 https://rogerdudler.github.io/git-guide/
 
 * git init
