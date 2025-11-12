@@ -1,5 +1,7 @@
-Following this collaboration instructions
+Following these collaboration instructions and git simple guide
 https://github.com/WWM-housinggame-data-analysis/R-data-analysis-BEPs/issues/8
+https://rogerdudler.github.io/git-guide/
+
 * git init
 * git add .
 * git commit -m "Comment"
