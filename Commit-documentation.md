@@ -6,6 +6,8 @@ https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/workin
 https://rogerdudler.github.io/git-guide/
 
 * git init
+* git config --global user.name "Your Name"
+* git config --global user.email "your@email.com"
 * git add .
 * git commit -m "Comment"
 * git branch -M main (create a branch name)
