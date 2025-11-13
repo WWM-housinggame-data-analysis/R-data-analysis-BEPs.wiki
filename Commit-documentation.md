@@ -11,5 +11,6 @@ https://rogerdudler.github.io/git-guide/
 * git push -u origin main (from local to own branch what evername is)      
 
 #vjcortesa
+* Data manipulation to answer the first data analysis question
 * Rearranging file structure and naming to allow for collaboration
 * Datasets, combine cvs to excel and how did players spend their money start
