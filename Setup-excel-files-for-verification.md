@@ -9,6 +9,12 @@
 * Database tables do not change name
 * Rename database id columns with the alias from the table to avoid id ambiguity. For example, player table p_id
 * Rename database added columns with the alias from the table it comes from. For example, player table p_id
+## Coding rules
+Data names indicate the data type for data analysis as prefix
+* var_: data variables
+* col_: data columns
+* df_: dataframes
+* calculated_:
 ### Combine_csvs_to_excel 
 Illustrates how the function works for one data folder from the session
 * If libraries are not running, run in the R console the command install.packages("library in the file")
