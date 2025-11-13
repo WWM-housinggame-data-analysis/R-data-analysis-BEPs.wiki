@@ -1,6 +1,14 @@
-## GameSession data
-Download the session data from the administration site and unzip the file locally
+## Data analysis folder structure
+`Datasets: Raw data downloaded from the survey or game website`
 
+`Scripts_githubcoder: Raw data downloaded from the survey or game website`
+
+`> functions: code common elements for the data analysis`
+
+## Database rules
+* Database tables do not change name
+* Rename database id columns with the alias from the table to avoid id ambiguity. For example, player table p_id
+* Rename database added columns with the alias from the table it comes from. For example, player table p_id
 ### Combine_csvs_to_excel 
 Illustrates how the function works for one data folder from the session
 * If libraries are not running, run in the R console the command install.packages("library in the file")
