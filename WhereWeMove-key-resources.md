@@ -1,3 +1,5 @@
+Discovering statistics using R: https://batrachos.com/sites/default/files/pictures/Books/Field_ea_2012_Discovering%20Statistics%20using%20R.pdf
+
 Administration website: https://housing-game.tbm.tudelft.nl/housinggame-admin/jsp/admin/login.jsp
 
 Facilitator website: https://housing-game.tbm.tudelft.nl/housinggame-facilitator/jsp/facilitator/login.jsp
