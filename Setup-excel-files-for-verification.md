@@ -8,7 +8,7 @@
 ## Database rules
 * Database tables do not change name
 * Rename database id columns with the alias from the table to avoid id ambiguity. For example, player table p_id
-* Rename database added columns with the alias from the table it comes from. For example, player table p_id
+* Rename database added columns with the alias from the table it comes from. For example, code comes from the player table p_code
 ## Coding rules
 Data names indicate the data type for data analysis as prefix
 * var_: data variables
