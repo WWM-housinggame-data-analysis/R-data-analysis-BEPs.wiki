@@ -1,6 +1,9 @@
-
+# Example thesis to write the method
 [BEP onderzoeksrapport Noortje de Vreede](https://brightspace.tudelft.nl/d2l/le/content/775637/viewContent/4349172/View)
-[Voting advice applications and deliberative democracy Julia de Koning](https://brightspace.tudelft.nl/d2l/le/content/775637/viewContent/4349168/View)
+
+[Voting advice applications and deliberative democracy Julia de Koning]
+(https://brightspace.tudelft.nl/d2l/le/content/775637/viewContent/4349168/View)
+
 [Corné Snoeij - Agent Based Model](https://brightspace.tudelft.nl/d2l/le/content/775637/viewContent/4349170/View)
 # Latent Class Analysis
 ## Steps to perform the analysis:
