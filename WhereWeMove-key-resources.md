@@ -17,6 +17,7 @@
 * Step 7: Data categorisation
 
 ## References for further reading:
+* [Praatt (2020): Latent Class Analysis Presentation:] (https://pop.princeton.edu/sites/g/files/toruqf496/files/documents/2020Jan_LatentClassAnalysis.pdf)
 * [Data Analysis examples (2024):] (https://stats.oarc.ucla.edu/mplus/dae/latent-class-analysis/)
 * [Van Lissa et al. (2023) Recommended practices for the latent class analysis] (https://www.tandfonline.com/doi/full/10.1080/10705511.2023.2250920#abstract)
 * [Van Lissa et al. (2023) Guidance example of the best practices with continuous variables] (https://tandf.figshare.com/articles/journal_contribution/Recommended_Practices_in_Latent_Class_Analysis_Using_the_Open-Source_R-Package_tidySEM/24274621/1?file=42609229)
