@@ -3,7 +3,7 @@
 * [Data Analysis examples (2024):] (https://stats.oarc.ucla.edu/mplus/dae/latent-class-analysis/)
 * [Van Lissa et al. (2023) Recommended practices for the latent class analysis] (https://www.tandfonline.com/doi/full/10.1080/10705511.2023.2250920#abstract)
 * [Van Lissa et al. (2023) Guidance example of the best practices with continuous variables] (https://tandf.figshare.com/articles/journal_contribution/Recommended_Practices_in_Latent_Class_Analysis_Using_the_Open-Source_R-Package_tidySEM/24274621/1?file=42609229)
-
+* [SChreiber (2011): Latent Class Analysis: An example for reporting results] (https://www.researchgate.net/publication/311243683_Latent_Class_Analysis_An_example_for_reporting_results)
 # Guidance on Statistics
 [Natalie's reference recommended for the statistical tests](https://eur03.safelinks.protection.outlook.com/?url=https%3A%2F%2Fstatsandr.com%2Fblog%2Ffiles%2Foverview-statistical-tests-statsandr.pdf&data=05%7C02%7CV.J.CortesArevalo%40tudelft.nl%7Cf4924d7028a74ceb6bd908de0710bc9d%7C096e524d692940308cd38ab42de0887b%7C0%7C0%7C638955965619508949%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=UUa4g1rLAk8zQIKWva9xPb1BituCIj%2BiHYAXuWbyX8c%3D&reserved=0)
 
