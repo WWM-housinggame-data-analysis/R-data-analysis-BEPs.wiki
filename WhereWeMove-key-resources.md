@@ -7,7 +7,7 @@
 * Step 4: Estimation Methods
 * Step 5: Model Selection
 * Step 5: Model Selection
-* Step 6: Visualisation: When visualising the results, I noticed that some response class categories are missing for certain questions in a class (e.g., no one in Class 2 chose "Strongly Disagree" for Question 7).
+* Step 6: Visualisation
 * Step 7: Data categorisation
 
 ## References for further reading:
