@@ -1,3 +1,7 @@
+
+[BEP onderzoeksrapport Noortje de Vreede](https://brightspace.tudelft.nl/d2l/le/content/775637/viewContent/4349172/View)
+[Voting advice applications and deliberative democracy Julia de Koning](https://brightspace.tudelft.nl/d2l/le/content/775637/viewContent/4349168/View)
+[Corné Snoeij - Agent Based Model](https://brightspace.tudelft.nl/d2l/le/content/775637/viewContent/4349170/View)
 # Latent Class Analysis
 ## Steps to perform the analysis:
 [Latent Class Analysis in R (2025): Coding example using package poLCA] (https://www.geeksforgeeks.org/r-machine-learning/latent-class-analysis-in-r/)
@@ -5,7 +9,6 @@
 * Step 2: Data Preparation
 * Step 3: Model Specification
 * Step 4: Estimation Methods
-* Step 5: Model Selection
 * Step 5: Model Selection
 * Step 6: Visualisation
 * Step 7: Data categorisation
