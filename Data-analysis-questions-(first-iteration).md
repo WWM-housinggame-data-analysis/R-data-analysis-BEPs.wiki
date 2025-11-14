@@ -4,17 +4,17 @@
 
 According to the game actions as available in the player's and facilitator's website
 ## Settings
-* What type of houses are available every round?
-* What is the player's budget and expectations?
-* Which measures costs and effects?
-* Which news apply every round?
-* How is risk perception assessed?
+* GS1: What type of houses are available every round?
+* GS2: What is the player's budget and expectations?
+* GS3: Which measures costs and effects?
+* GS4: How is risk perception assessed?
+* GS5: Which news apply every round?
 ## Gameplay
-* Where do players prefer to live? 
-* How did players spend their money? 
-* Which measures do players choose in the game?
-* How was the flood experience in the game?
-* How do damage and satisfaction changes influence choices?
+* GP1: Where do players prefer to live? 
+* GP2: How did players spend their money? 
+* GP3: Which measures do players choose in the game?
+* GP4: How was the flood experience in the game?
+* GP5: How do damage and satisfaction changes influence choices?
 
 <img width="235" height="336" alt="image" src="https://github.com/user-attachments/assets/885791ca-08a3-4cf4-b24c-367ac21a838a" />
 
