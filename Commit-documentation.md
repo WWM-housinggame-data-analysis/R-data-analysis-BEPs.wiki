@@ -3,6 +3,8 @@ https://github.com/WWM-housinggame-data-analysis/R-data-analysis-BEPs/issues/8
 
 https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/fork-a-repo
 
+https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/syncing-a-fork
+
 https://rogerdudler.github.io/git-guide/
 
 * git init
