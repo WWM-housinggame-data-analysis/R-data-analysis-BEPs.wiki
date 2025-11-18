@@ -17,6 +17,7 @@ https://rogerdudler.github.io/git-guide/
 * git push -u origin main (from local to own branch what evername is)      
 
 #vjcortesa
+* Updated the scripts for reading all riskperception datasets
 * Updated the scripts for riskperception dataset reading
 * Updated the scripts for the LCA 
 * Updated the scripts to plot the first graph
