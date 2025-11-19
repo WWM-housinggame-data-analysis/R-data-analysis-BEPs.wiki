@@ -1,3 +1,8 @@
+# Decision making model behind the game
+
+<img width="1827" height="952" alt="image" src="https://github.com/user-attachments/assets/13c3eeaf-ec9a-413e-bc33-e10377f1c20d" />
+
+# Game usets
 <img width="602" height="295" alt="image" src="https://github.com/user-attachments/assets/7851acb0-996a-4c30-8d2a-680080b17e4a" />
 
 # Questions to answer
