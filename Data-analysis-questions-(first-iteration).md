@@ -1,6 +1,13 @@
 # Decision making model behind the game
 
-<img width="1827" height="952" alt="image" src="https://github.com/user-attachments/assets/13c3eeaf-ec9a-413e-bc33-e10377f1c20d" />
+We refer to the model below in the [game brochure](https://pure.tudelft.nl/ws/portalfiles/portal/180909041/WhereWeMove-Brochure_Final.pdf) and [underlying thesis] (https://repository.tudelft.nl/file/File_49c509e5-62a2-4ae3-bb56-54184babcf3b?preview=1).
+There are three models behind the game design:
+- Figure 9: Visual representation of the describe and expanded PMT based on Babcicky and Seebauer (2019) and Oakley et al.
+(2020)
+- Figure 6: Visual representation of the Tiebout model
+- Fig. 1. The stage model of self-regulated behavioral change [from Bamberg](https://www.sciencedirect.com/science/article/pii/S0272494413000042).
+
+<img width="700" alt="image" src="https://github.com/user-attachments/assets/13c3eeaf-ec9a-413e-bc33-e10377f1c20d" />
 
 # Game usets
 <img width="602" height="295" alt="image" src="https://github.com/user-attachments/assets/7851acb0-996a-4c30-8d2a-680080b17e4a" />
